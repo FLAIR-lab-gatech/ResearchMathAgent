@@ -1,0 +1,73 @@
+# ------------------------------
+# LaTeX build artifacts
+# ------------------------------
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+/main.pdf
+
+# ------------------------------
+# Python build artifacts
+# ------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Beamer / presentation artifacts
+*.nav
+*.snm
+*.vrb
+
+# Temporary / backup files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.venv/
+.deps/
+
+# Google Cloud service account key files (never commit credentials)
+gcloud-key*.json
+*-service-account.json
+*-service-account-key.json
+service_account*.json
+
+# Research state written by rma solve (store, issues, proof history, reports)
+documents/
+
+# Data and solver outputs (large, not versioned here).
+/data/*
+.locks/
+outputs/
+drafts/
+
+# Local secrets (ANTHROPIC_API_KEY etc.)
+.env.local
+
+logs
+
+# local credential files (never commit)
+.env.*.local
