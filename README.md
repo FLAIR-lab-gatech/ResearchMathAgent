@@ -163,6 +163,8 @@ The suite runs fully offline: every model-backed component is replaced by a dete
 
 ## Acknowledgements
 
+This work was supported by the National Science Foundation under grant 2409016. The authors acknowledge the National Artificial Intelligence Research Resource (NAIRR) Pilot and the computing resources it provided for contributing to this research. This research was supported by the National Science Foundation through the ACCESS program and AWS through the CloudBank project, which is supported by National Science Foundation grant #1925001.
+
 We thank the creators and maintainers of Erdős Problems (Terence Tao and contributors), Formal Conjectures (Google DeepMind), ResearchMath-14k, Unsolved Math, the AIM problem lists, and the SOOHAK Challenge organizers for evaluating RMA. We also thank PoggioAI (`PoggioAI_MSc`), [TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) and [Andrej Karpathy](https://github.com/karpathy)'s [autoresearch](https://github.com/karpathy/autoresearch) for open-source work that inspired parts of this system.
 
 
